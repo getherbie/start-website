@@ -15,6 +15,14 @@ services:
       - "8888:80"
     depends_on:
       - install
+      - mailpit
+  # Local mail catcher: SMTP on 127.0.0.1:1025, UI on http://127.0.0.1:8025.
+  # scripts/init-config.php points the contact form at this service.
+  mailpit:
+    image: axllent/mailpit:latest
+    ports:
+      - "1025:1025"
+      - "8025:8025"
   install:
     build:
       context: .

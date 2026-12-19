@@ -26,7 +26,8 @@ Seven themes, example pages, a small blog, contact form and site search.
     cd mywebsite
     docker compose up website
 
-Open <http://localhost:8888>.
+Open <http://localhost:8888>. Outgoing mail, such as the contact form, is caught by
+Mailpit: SMTP on port 1025, inbox at <http://localhost:8025>.
 
 <details>
 <summary>Without Docker (PHP & Composer required)</summary>
@@ -37,6 +38,9 @@ Open <http://localhost:8888>.
 
 Optional: `HERBIE_DEBUG=1 php -S localhost:8888 index.php` for debug output, or
 `XDEBUG_MODE=debug php -S localhost:8888 index.php` for Xdebug.
+
+For mail, run Mailpit yourself (for example `brew install mailpit && mailpit`) and
+set the SMTP host in `site/config/main.php` to `127.0.0.1`.
 
 </details>
 
@@ -153,6 +157,9 @@ Open <http://localhost:8888>.
 
     docker compose run --rm install    # install Composer dependencies
     docker compose run --rm bash       # open a shell
+
+Mailpit starts with the website: SMTP on port 1025, inbox at
+<http://localhost:8025>.
 
 Set `PHP_VERSION` to 8.3–8.6 (default 8.3), e.g.
 `PHP_VERSION=8.6 docker compose up website`.
