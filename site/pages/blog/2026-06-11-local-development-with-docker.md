@@ -24,6 +24,9 @@ docker compose up website
 Open <http://localhost:8888>. Press `Ctrl+C` to stop the container. To run it in the
 background, add `-d` and use `docker compose down` when you are finished.
 
+The contact form sends its mail to Mailpit, which starts alongside the website:
+SMTP runs on port 1025 and the inbox is at <http://localhost:8025>.
+
 ## What the container does
 
 PHP serves `web/index.php`, and Herbie reads content from `site/`. Twig templates

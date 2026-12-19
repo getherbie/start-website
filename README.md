@@ -12,7 +12,7 @@ Seven themes, example pages, a small blog, contact form and site search.
 ## What's Included
 
 * [Herbie CMS](https://github.com/getherbie/herbie) with Twig and Markdown
-* Docker Compose with PHP 8.3 by default (8.3–8.6 supported)
+* Docker Compose with PHP 8.3 by default (8.3–8.6 supported) and Mailpit for local mail
 * Example pages and a blog with posts, authors, categories, tags, archive and Atom feed
 * Seven themes and a floating switcher: `default`, `dark`, `journal`, `spotlight`, `docs`, `portfolio`, `high-contrast`
 * Dependency-free CSS with custom properties — no framework, no icon font
