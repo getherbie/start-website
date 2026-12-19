@@ -26,4 +26,4 @@ More authors also means more bylines to demonstrate. Each post links to an autho
 profile, and each profile lists the posts written by that person. Add your own profile
 by copying a file in `site/pages/blog/author` and using a new `author_id`.
 
-You can meet everyone on the {{ link_page('blog/author', 'authors page') }}.
+You can meet everyone on the {{ page_link('blog/author', 'authors page') }}.

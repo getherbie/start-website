@@ -53,7 +53,7 @@ can filter on them. Add your own fields the same way — no schema changes neede
 ## Keep bodies readable
 
 Write headings, lists and code blocks in ordinary Markdown. Use
-`{{ '{{' }} link_page('about', 'about this site') {{ '}}' }}` when you want a link that
+`{{ '{{' }} page_link('about', 'about this site') {{ '}}' }}` when you want a link that
 keeps working if a route changes. The
-{{ link_page('getting-started', 'getting-started guide') }} has a complete page
+{{ page_link('getting-started', 'getting-started guide') }} has a complete page
 example you can copy.

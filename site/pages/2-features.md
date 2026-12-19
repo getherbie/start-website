@@ -31,5 +31,5 @@ change or remove — there is no hidden configuration layer and no database.
 ## Try it out
 
 Switch themes with the button in the bottom-right corner, search for a term such as "theme", open a
-{{ link_page('blog', 'blog post') }} and follow the author and tag links, or send a
-message through {{ link_page('contact', 'the contact form') }}.
+{{ page_link('blog', 'blog post') }} and follow the author and tag links, or send a
+message through {{ page_link('contact', 'the contact form') }}.

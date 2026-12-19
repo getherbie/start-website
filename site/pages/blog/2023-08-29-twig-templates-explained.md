@@ -49,4 +49,4 @@ only overrides CSS variables. Copy a template into your theme folder when you ne
 different markup; everything you leave behind still comes from the parent.
 
 For a hands-on example, read
-{{ link_page('blog/2026-04-22-customising-design-tokens', 'Customising Design Tokens') }}.
+{{ page_link('blog/2026-04-22-customising-design-tokens', 'Customising Design Tokens') }}.

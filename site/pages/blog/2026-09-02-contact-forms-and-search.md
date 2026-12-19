@@ -16,7 +16,7 @@ development with safe placeholder settings.
 
 ## The contact form
 
-The {{ link_page('contact', 'contact page') }} calls `{{ '{{' }} contact() {{ '}}' }}`. The
+The {{ page_link('contact', 'contact page') }} calls `{{ '{{' }} contact_form() {{ '}}' }}`. The
 plugin renders the fields, adds a CSRF token and a time check, and includes an
 ALTCHA captcha widget. Failed and successful submissions are handled by the same
 template.
@@ -38,7 +38,7 @@ form is never served from the page cache.
 ## The site search
 
 The search plugin indexes page titles, bodies and front matter. There is a small
-form in the sidebar of every default page and a full {{ link_page('search', 'search page') }}
+form in the sidebar of every default page and a full {{ page_link('search', 'search page') }}
 with the result list. Try a word that only appears in a blog post, such as
 `custom properties`, to see that posts are included.
 

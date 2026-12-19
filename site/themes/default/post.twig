@@ -9,9 +9,9 @@
                 <header class="post__header">
                     <p class="post__meta">
                         <time datetime="{{ page.date|date('Y-m-d') }}">{{ page.date|date('F j, Y') }}</time>
-                        {% if author %}<span class="post-card__sep">&middot;</span> by <a href="{{ url_rel(authorRoute) }}">{{ author.title }}</a>{% endif %}
+                        {% if author %}<span class="post-card__sep">&middot;</span> by <a href="{{ page_url(authorRoute) }}">{{ author.title }}</a>{% endif %}
                         {% for category in page.categories %}
-                            <span class="post-card__sep">&middot;</span> <a href="{{ url_rel('blog/category/' ~ category|lower) }}">{{ category }}</a>
+                            <span class="post-card__sep">&middot;</span> <a href="{{ page_url('blog/category/' ~ category|lower) }}">{{ category }}</a>
                         {% endfor %}
                     </p>
                     <h1>{{ page.title }}</h1>
@@ -26,7 +26,7 @@
                     {% if page.tags %}
                         <ul class="tag-list">
                             {% for tag in page.tags %}
-                                <li><a class="pill pill--tag" href="{{ url_rel('blog/tag/' ~ tag) }}">#{{ tag }}</a></li>
+                                <li><a class="pill pill--tag" href="{{ page_url('blog/tag/' ~ tag) }}">#{{ tag }}</a></li>
                             {% endfor %}
                         </ul>
                     {% endif %}
@@ -35,12 +35,12 @@
                         <section class="author-card">
                             {{ image('media/' ~ author.avatar, {class: 'author-avatar', alt: 'Illustrated portrait of ' ~ author.title}) }}
                             <div>
-                                <h2 class="author-card__name">Written by {{ link_page(authorRoute, author.title) }}</h2>
+                                <h2 class="author-card__name">Written by {{ page_link(authorRoute, author.title) }}</h2>
                                 <p class="author-card__bio">{{ author.bio }}</p>
                                 <p class="author-card__links">
                                     {% if author.email %}<a href="mailto:{{ author.email }}">Email</a>{% endif %}
                                     {% if author.website %}<a href="{{ author.website }}" target="_blank" rel="noopener">Website</a>{% endif %}
-                                    {{ link_page('blog/author', 'All authors') }}
+                                    {{ page_link('blog/author', 'All authors') }}
                                 </p>
                             </div>
                         </section>
@@ -55,7 +55,7 @@
                     <div class="widget__posts">
                         {% for item in query(site.page_list).where('type=post').where('route!=' ~ page.route).order('-date').limit(4).all() %}
                             <article class="post-card post-card--small">
-                                <h3 class="post-card__title">{{ link_page(item.route, item.title) }}</h3>
+                                <h3 class="post-card__title">{{ page_link(item.route, item.title) }}</h3>
                                 <p class="post-card__meta"><time datetime="{{ item.date|date('Y-m-d') }}">{{ item.date|date('M j, Y') }}</time></p>
                             </article>
                         {% endfor %}

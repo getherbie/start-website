@@ -23,7 +23,7 @@
                             <article class="archive-item">
                                 <time datetime="{{ post.date|date('Y-m-d') }}">{{ post.date|date('M j') }}</time>
                                 <div>
-                                    <h3>{{ link_page(post.route, post.title) }}</h3>
+                                    <h3>{{ page_link(post.route, post.title) }}</h3>
                                     {% if post.abstract %}<p>{{ post.abstract }}</p>{% endif %}
                                 </div>
                             </article>
@@ -35,7 +35,7 @@
 
                 {{ include('includes/pagination.twig') }}
 
-                <p class="content__more">{{ link_page('blog', 'All posts') }} &middot; {{ link_page('blog/feed.xml', 'Atom feed') }}</p>
+                <p class="content__more">{{ page_link('blog', 'All posts') }} &middot; {{ page_link('blog/feed.xml', 'Atom feed') }}</p>
             </div>
             <aside class="sidebar">
                 {{ include('includes/blog-nav.twig') }}

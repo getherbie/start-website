@@ -72,21 +72,21 @@ The post body goes here.
 ```
 
 The blog index, archive, author page and feed pick it up automatically. See the
-existing posts and the {{ link_page('blog/author', 'author profiles') }} for complete
+existing posts and the {{ page_link('blog/author', 'author profiles') }} for complete
 examples.
 
 ## Images and downloads
 
 This image is rendered through Herbie's `imagine()` Twig function:
 
-{{ imagine('img/tulpen.jpg') }}
+{{ imagine('/media/img/tulpen.jpg') }}
 
-And this is a {{ link_download('pdf/dummy.pdf', 'sample download', show_info=true) }}.
+And this is a {{ file_link('/media/pdf/dummy.pdf', 'sample download', show_info=true, download=true) }}.
 Both files live in `site/media`.
 
 ## Search and contact
 
-{{ link_page('search', 'The search page') }} uses the search plugin with a sidebar form.
-{{ link_page('contact', 'The contact page') }} renders the contact plugin with CSRF
+{{ page_link('search', 'The search page') }} uses the search plugin with a sidebar form.
+{{ page_link('contact', 'The contact page') }} renders the contact plugin with CSRF
 protection and an ALTCHA captcha. Check their configuration in
 `site/config/main.php` before going live.

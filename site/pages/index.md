@@ -37,6 +37,6 @@ CSS, no framework and no external icon font to load.
 
 ### Start with the basics
 
-Read {{ link_page('getting-started', 'Getting Started') }} to learn where things live,
-then browse {{ link_page('blog', 'the blog') }} for longer examples. The
-{{ link_page('contact', 'contact page') }} shows the form and captcha in action.
+Read {{ page_link('getting-started', 'Getting Started') }} to learn where things live,
+then browse {{ page_link('blog', 'the blog') }} for longer examples. The
+{{ page_link('contact', 'contact page') }} shows the form and captcha in action.

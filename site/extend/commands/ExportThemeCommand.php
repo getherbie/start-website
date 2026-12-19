@@ -6,6 +6,7 @@ namespace startWebsite\Commands;
 
 use herbie\Config;
 use startWebsite\ThemeFiles;
+use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputArgument;
 use Symfony\Component\Console\Input\InputInterface;
@@ -19,11 +20,9 @@ require_once dirname(__DIR__) . '/theme_files.php';
  * through `themeParent`; the export overlays the chosen theme on `default` so the
  * result can be copied 1:1 into another project without a parent theme.
  */
+#[AsCommand(name: 'export-theme', description: 'Exports a theme as a standalone folder')]
 final class ExportThemeCommand extends Command
 {
-    protected static $defaultName = 'export-theme';
-    protected static $defaultDescription = 'Exports a theme as a standalone folder';
-
     public function __construct(private readonly Config $config)
     {
         parent::__construct();

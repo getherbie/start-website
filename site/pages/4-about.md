@@ -26,9 +26,9 @@ change more often than they grow.
 
 ## Credits and links
 
-* {{ link_page('https://github.com/getherbie/herbie', 'Herbie CMS on GitHub', {target: '_blank'}) }}
-* {{ link_page('https://herbie.tebe.ch', 'Herbie CMS website', {target: '_blank'}) }}
-* {{ link_page('https://github.com/getherbie/start-website', 'Herbie Website Starter on GitHub', {target: '_blank'}) }}
+* {{ page_link('https://github.com/getherbie/herbie', 'Herbie CMS on GitHub', {target: '_blank'}) }}
+* {{ page_link('https://herbie.tebe.ch', 'Herbie CMS website', {target: '_blank'}) }}
+* {{ page_link('https://github.com/getherbie/start-website', 'Herbie Website Starter on GitHub', {target: '_blank'}) }}
 
 If you want to meet the people behind the example posts, have a look at the
-{{ link_page('blog/author', 'author profiles') }}.
+{{ page_link('blog/author', 'author profiles') }}.

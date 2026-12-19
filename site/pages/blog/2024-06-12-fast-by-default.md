@@ -30,7 +30,7 @@ and for sites on slow connections.
 Herbie writes compiled templates to `site/runtime`, published assets to `web/assets`
 and image variants to `web/cache`. These directories are safe to delete: the next
 request recreates what is needed. See
-{{ link_page('blog/2026-06-11-local-development-with-docker', 'Local Development with Docker') }}
+{{ page_link('blog/2026-06-11-local-development-with-docker', 'Local Development with Docker') }}
 for the exact commands.
 
 ## Measure before optimising

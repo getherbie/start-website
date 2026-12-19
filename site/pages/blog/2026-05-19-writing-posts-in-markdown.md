@@ -49,7 +49,7 @@ can also call Twig functions inside a post, which is how the example pages link 
 other parts of the site:
 
 ```markdown
-Read {{ '{{' }} link_page('blog', 'the blog') {{ '}}' }} for more articles.
+Read {{ '{{' }} page_link('blog', 'the blog') {{ '}}' }} for more articles.
 ```
 
 Use `{{ '{{' }}` and `{{ '}}' }}` when you want to show Twig syntax in a post instead

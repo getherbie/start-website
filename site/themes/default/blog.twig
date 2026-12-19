@@ -17,7 +17,7 @@
 
                 {{ include('includes/pagination.twig') }}
 
-                <p class="content__more">{{ link_page('blog/archive', 'Browse the full archive') }} &middot; {{ link_page('blog/feed.xml', 'Subscribe to the Atom feed') }}</p>
+                <p class="content__more">{{ page_link('blog/archive', 'Browse the full archive') }} &middot; {{ page_link('blog/feed.xml', 'Subscribe to the Atom feed') }}</p>
             </div>
             <aside class="sidebar">
                 {{ include('includes/simplesearch.twig') }}

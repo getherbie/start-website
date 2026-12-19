@@ -32,4 +32,4 @@ it with a single file deletion, it belongs here.
 The project stays intentionally modest. More posts, better examples and clearer
 documentation are planned; a build pipeline, a database and an admin interface are
 not. If you want to see where things live, start with the
-{{ link_page('getting-started', 'getting-started guide') }}.
+{{ page_link('getting-started', 'getting-started guide') }}.

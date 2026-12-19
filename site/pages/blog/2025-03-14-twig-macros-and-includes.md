@@ -42,5 +42,5 @@ belongs in an include or macro.
 The layouts in this starter are intentionally plain: a few queries, a few includes
 and no clever abstractions. When a template gets hard to read, split it rather than
 adding another layer. Read
-{{ link_page('blog/2023-08-29-twig-templates-explained', 'Twig Templates Explained') }}
+{{ page_link('blog/2023-08-29-twig-templates-explained', 'Twig Templates Explained') }}
 for the full picture.

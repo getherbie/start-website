@@ -2,7 +2,7 @@
     <h2 class="widget__title">Categories</h2>
     <ul class="widget__list">
         {% for category in blog_terms(site.page_list, 'categories') %}
-            <li><a href="{{ url_rel('blog/category/' ~ category|lower) }}">{{ category }}</a></li>
+            <li><a href="{{ page_url('blog/category/' ~ category|lower) }}">{{ category }}</a></li>
         {% endfor %}
     </ul>
 </section>
@@ -11,7 +11,7 @@
     <h2 class="widget__title">Tags</h2>
     <ul class="widget__list widget__list--inline">
         {% for tag in blog_terms(site.page_list, 'tags') %}
-            <li><a class="pill pill--tag" href="{{ url_rel('blog/tag/' ~ tag) }}">#{{ tag }}</a></li>
+            <li><a class="pill pill--tag" href="{{ page_url('blog/tag/' ~ tag) }}">#{{ tag }}</a></li>
         {% endfor %}
     </ul>
 </section>
@@ -20,7 +20,7 @@
     <h2 class="widget__title">More from the blog</h2>
     <ul class="widget__list">
         {% for item in site.data.footer.blogMore %}
-            <li>{{ link_page(item.route, item.label) }}</li>
+            <li>{{ page_link(item.route, item.label) }}</li>
         {% endfor %}
     </ul>
 </section>

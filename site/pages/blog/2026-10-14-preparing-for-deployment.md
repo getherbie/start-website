@@ -32,7 +32,7 @@ secrets, the form looks fine but submissions go nowhere.
 
 The generated config sets `plugins.contact.smtp` from `SMTP_HOST`, `SMTP_USERNAME`
 and `SMTP_PASSWORD` (port 587, STARTTLS). The
-{{ link_page('contact', 'contact page') }} then sends messages through your provider.
+{{ page_link('contact', 'contact page') }} then sends messages through your provider.
 Test the form once after deploying — a working page render does not prove that mail
 delivery works.
 
@@ -47,7 +47,7 @@ search engines. Remove the file when the site is ready to be indexed.
 Before you announce the site, confirm that:
 
 * every navigation link resolves, including author, tag and category pages;
-* the {{ link_page('blog/feed.xml', 'Atom feed') }} uses your real domain;
+* the {{ page_link('blog/feed.xml', 'Atom feed') }} uses your real domain;
 * the theme switcher remembers a choice across a reload;
 * search returns results from blog posts, not just static pages.
 

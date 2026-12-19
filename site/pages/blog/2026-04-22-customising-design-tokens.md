@@ -60,5 +60,5 @@ and needs no extra tokens.
 ## Check the result
 
 Switch between themes with the button in the bottom-right corner and look at a page with a form, a code block and
-a blog post. The {{ link_page('contact', 'contact page') }} and any
-{{ link_page('blog', 'article') }} are good places to spot a token you missed.
+a blog post. The {{ page_link('contact', 'contact page') }} and any
+{{ page_link('blog', 'article') }} are good places to spot a token you missed.

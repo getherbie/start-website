@@ -33,11 +33,11 @@ old routes as redirects if you rename a page.
 
 ## The feed helps too
 
-The {{ link_page('blog/feed.xml', 'Atom feed') }} lists every post with a stable URL and
+The {{ page_link('blog/feed.xml', 'Atom feed') }} lists every post with a stable URL and
 a date. It is useful for readers and gives crawlers a simple map of your articles.
 
 ## Remember the demo header
 
 While the site is a demo, a middleware sends `noindex, nofollow`. Remove it as described
-in {{ link_page('blog/2026-10-14-preparing-for-deployment', 'Preparing the Site for Deployment') }}
+in {{ page_link('blog/2026-10-14-preparing-for-deployment', 'Preparing the Site for Deployment') }}
 before you expect traffic.

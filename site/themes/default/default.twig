@@ -13,7 +13,7 @@
                     <div class="widget__posts">
                         {% for post in query(site.page_list).where('type=post').order('-date').limit(3).all() %}
                             <article class="post-card post-card--small">
-                                <h3 class="post-card__title">{{ link_page(post.route, post.title) }}</h3>
+                                <h3 class="post-card__title">{{ page_link(post.route, post.title) }}</h3>
                                 <p class="post-card__meta"><time datetime="{{ post.date|date('Y-m-d') }}">{{ post.date|date('M j, Y') }}</time></p>
                             </article>
                         {% endfor %}

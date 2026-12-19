@@ -11,15 +11,15 @@ no_search: true
 <feed xmlns="http://www.w3.org/2005/Atom">
     <title>{{ site.data.site.title }} Blog</title>
     <subtitle>{{ site.data.site.description }}</subtitle>
-    <link href="{{ url_abs('blog/feed.xml') }}" rel="self" />
-    <link href="{{ url_abs('blog') }}" />
-    <id>{{ url_abs('blog') }}</id>
+    <link href="{{ page_url('blog/feed.xml', absolute: true) }}" rel="self" />
+    <link href="{{ page_url('blog', absolute: true) }}" />
+    <id>{{ page_url('blog', absolute: true) }}</id>
     <updated>{{ 'now'|date('c') }}</updated>
 {% for post in query(site.page_list).where('type=post').order('-date').all() %}
     <entry>
         <title>{{ post.title }}</title>
-        <link href="{{ url_abs(post.route) }}" />
-        <id>{{ url_abs(post.route) }}</id>
+        <link href="{{ page_url(post.route, absolute: true) }}" />
+        <id>{{ page_url(post.route, absolute: true) }}</id>
         <published>{{ post.date|date('c') }}</published>
         <updated>{{ post.date|date('c') }}</updated>
         <summary>{{ post.abstract }}</summary>

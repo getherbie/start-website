@@ -7,6 +7,7 @@ namespace HerbieWebsiteStarter\Plugin\Blog;
 use herbie\AbstractPlugin;
 use herbie\HttpException;
 use herbie\Page;
+use herbie\PageFactory;
 use herbie\PageRepositoryInterface;
 use herbie\Plugin;
 use herbie\Site;
@@ -23,6 +24,7 @@ use Psr\Http\Server\RequestHandlerInterface;
 final class BlogPlugin extends AbstractPlugin
 {
     public function __construct(
+        private readonly PageFactory $pageFactory,
         private readonly PageRepositoryInterface $pageRepository,
         private readonly Site $site,
     ) {}
@@ -73,7 +75,7 @@ final class BlogPlugin extends AbstractPlugin
                 $title,
                 'author',
                 '# ' . $title . "\n\n" . (string)($author['about'] ?? '')
-                    . "\n\nBrowse the {{ link_page('blog', 'blog index') }} for articles by all authors.",
+                    . "\n\nBrowse the {{ page_link('blog', 'blog index') }} for articles by all authors.",
                 extra: [
                     'type' => 'blog-author',
                     'author_id' => $id,
@@ -183,7 +185,7 @@ final class BlogPlugin extends AbstractPlugin
             $data['filter_field'] = $filterField;
             $data['filter_value'] = $filterValue;
         }
-        return new Page(array_merge($data, $extra), ['default' => $intro]);
+        return $this->pageFactory->newPage(array_merge($data, $extra), ['default' => $intro]);
     }
 
     /**

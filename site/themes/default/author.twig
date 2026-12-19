@@ -32,7 +32,7 @@
 
                 {{ include('includes/pagination.twig') }}
 
-                <p class="content__more">{{ link_page('blog/author', 'All authors') }} &middot; {{ link_page('blog', 'All posts') }}</p>
+                <p class="content__more">{{ page_link('blog/author', 'All authors') }} &middot; {{ page_link('blog', 'All posts') }}</p>
             </div>
             <aside class="sidebar">
                 {{ include('includes/blog-nav.twig') }}

@@ -3,16 +3,16 @@
 <article class="post-card">
     <p class="post-card__meta">
         <time datetime="{{ post.date|date('Y-m-d') }}">{{ post.date|date('M j, Y') }}</time>
-        {% if author %}<span class="post-card__sep">&middot;</span> by <a href="{{ url_rel(authorRoute) }}">{{ author.title }}</a>{% endif %}
+        {% if author %}<span class="post-card__sep">&middot;</span> by <a href="{{ page_url(authorRoute) }}">{{ author.title }}</a>{% endif %}
     </p>
-    <h3 class="post-card__title">{{ link_page(post.route, post.title) }}</h3>
+    <h3 class="post-card__title">{{ page_link(post.route, post.title) }}</h3>
     {% if post.abstract %}<p class="post-card__abstract">{{ post.abstract }}</p>{% endif %}
     <div class="post-card__footer">
         {% for category in post.categories %}
-            <a class="pill" href="{{ url_rel('blog/category/' ~ category|lower) }}">{{ category }}</a>
+            <a class="pill" href="{{ page_url('blog/category/' ~ category|lower) }}">{{ category }}</a>
         {% endfor %}
         {% for tag in post.tags %}
-            <a class="pill pill--tag" href="{{ url_rel('blog/tag/' ~ tag) }}">#{{ tag }}</a>
+            <a class="pill pill--tag" href="{{ page_url('blog/tag/' ~ tag) }}">#{{ tag }}</a>
         {% endfor %}
     </div>
 </article>

@@ -37,4 +37,4 @@ property mattered more than any feature we added.
 
 To everyone who tried the starter and sent a note: the practical questions were
 the best guide for what to write here. More examples are on the way; see the
-{{ link_page('blog/archive', 'archive') }} for everything published so far.
+{{ page_link('blog/archive', 'archive') }} for everything published so far.

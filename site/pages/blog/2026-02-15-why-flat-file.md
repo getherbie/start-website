@@ -18,7 +18,7 @@ choice shapes the whole project.
 
 A page is a readable text file with a YAML header and a Markdown body. You can open
 it in Vim, VS Code or a plain text editor — there is no admin interface to learn
-and no database connection to configure. The {{ link_page('getting-started', 'getting-started guide') }}
+and no database connection to configure. The {{ page_link('getting-started', 'getting-started guide') }}
 walks through the file format.
 
 ## Version control becomes trivial
@@ -42,4 +42,4 @@ writers editing at the same time, a database-backed CMS will serve you better. F
 brochure sites, documentation and small blogs like this one, the simplicity wins.
 
 The blog itself demonstrates the approach: each post, author and tag is a normal page.
-Browse the {{ link_page('blog/archive', 'archive') }} to see how they fit together.
+Browse the {{ page_link('blog/archive', 'archive') }} to see how they fit together.
